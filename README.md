@@ -1,50 +1,39 @@
-# Nidhi Bharvad
+<div align="center">
+<img src="./assets/hero-banner.svg" alt="Nidhi Bharvad" width="100%" />
 
-## Hero & Contact Bar
-
-![](assets/hero-banner.svg)
-
-[@nidhi_builds_](https://instagram.com/nidhi_builds_)  [![LinkedIn](https://img.shields.io/badge/@bharvadnidhi-?style=flat-square&color=161B22&labelColor=0D1117)](https://linkedin.com/in/bharvadnidhi)  [![Email](https://img.shields.io/badge/bharvadnidhi11@gmail.com-?style=flat-square&color=161B22&labelColor=0D1117)](mailto:bharvadnidhi11@gmail.com)
+<!-- Contact Bar -->
+<p align="center">
+  <a href="https://instagram.com/nidhi_builds_">
+    <img src="https://img.shields.io/badge/Instagram-@nidhi__builds_-161B22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/nidhi-bharvad">
+    <img src="https://img.shields.io/badge/LinkedIn-Nidhi_Bharvad-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:bharvadnidhi11@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bharvadnidhi11%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=00FF9C" alt="Email" />
+  </a>
+</p>
+</div>
 
 ## Engineering Overview
 
-Computer Engineering graduate with CPI: 9.40, driven by an **Understand — Experiment — Build** approach. Combining AI/ML expertise with low-level systems implementation in Python, C, and Rust. Building in public at [@nidhi_builds_](https://instagram.com/nidhi_builds_).
+CSE student guided by an **Understand — Experiment — Build** approach. Focused on AI/ML, agentic workflows, and low-level systems programming across Python, C, and Rust—while documenting builds and technical breakdowns in public at **[@nidhi_builds_](https://instagram.com/nidhi_builds_)**.
 
-- **Applied Deep Learning**: U-Net, ResNet34 generative models for geospatial and vision tasks
-- **Agentic AI & Tooling**: Custom agent frameworks, MCP integration, tool-built pipelines
-- **Systems & Security**: eBPF observability, Sigma rule development, AST-based code analysis
+- **Applied Deep Learning:** Semantic segmentation and model evaluation using `U-Net` and `ResNet34`.
+- **Agentic AI & Tooling:** Building structured workflows with `Generative AI`, `Agentic AI`, `MCP`, and `Streamlit`.
+- **Systems & Security:** Working across `C`, `Rust`, `eBPF`, and `Sigma Rules / AST Parsing`.
 
 ## Engineering Workflow
 
-![](assets/architecture.svg)
+<img src="./assets/architecture.svg" alt="Engineering Workflow" width="100%" />
 
 ## Featured Projects
 
-<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+1. **[WSP](https://github.com/bharvadnidhi9/WSP)** — Weight Space Programming for efficient neural network composition and parameter manipulation. Primary language: **Python**.
 
-<a href="https://github.com/bharvadnidhi9" style="text-decoration: none;">
-  <img src="assets/card-flood-seg.svg" alt="Flood Segmentation" style="max-width: 45%; height: auto; border: none;">
-</a>
-<a href="https://github.com/bharvadnidhi9" style="text-decoration: none;">
-  <img src="assets/card-safepulse.svg" alt="SafePulse" style="max-width: 45%; height: auto; border: none;">
-</a>
-</div>
+2. **[Rowiee](https://github.com/bharvadnidhi9/Rowiee)** — AI agents that helps in study. Primary language: **Python**; also uses TypeScript, HTML, Kotlin, JavaScript, CSS, and Mako.
 
-<div style="text-align: center; margin: 16px 0;">
-
-<a href="https://github.com/bharvadnidhi9" style="text-decoration: none;">
-  <img src="assets/card-stern.svg" alt="Stern — A Garden of Thoughts" style="max-width: 30%; height: auto; border: none;">
-</a>
-
-</div>
-
-**Flood Segmentation**: Geospatial water zone detection using U-Net and ResNet34 for satellite and aerial image segmentation.
-
-**SafePulse**: Real-time monitoring and alerting system with generative AI-driven anomaly detection and eBPF-based observability.
-
-**Stern — A Garden of Thoughts**: Structured knowledge workspace for organizing ideas and exploring generative AI and agentic workflows.
-
-**Weight Space Programming**: Optimizing neural network weight spaces for efficient agentic model composition and parameter manipulation.
+3. **[Stern](https://github.com/bharvadnidhi9/Stern)** — A Garden Of Thoughts: structured knowledge workspace for organizing ideas and exploring generative AI and agentic workflows. Primary language: **HTML**.
 
 ## Content Creation & Building in Public
 
@@ -52,63 +41,45 @@ Computer Engineering graduate with CPI: 9.40, driven by an **Understand — Expe
 
 ## Technical Stack
 
-<div style="text-align: center; margin: 16px 0;">
-
-[![skillicons](https://skillicons.dev/icons?i=python,c,rust,git,github&theme=dark)](https://skillicons.dev)
-
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,c,rust,git,github&theme=dark" alt="Skill Icons" />
+  </a>
 </div>
 
 <table style="width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0;">
-  <tr style="height: 28px;">
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&labelColor=0D1117" alt="Python" style="margin: 0; vertical-align: middle;">
+  <tr style="height: 32px; width: 100%;">
+    <td style="width: 50%; text-align: center; padding: 0; vertical-align: middle; display: table-cell;">
+      <div style="text-align: left; margin: 0 auto;">
+        <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&labelColor=0D1117" alt="Python" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/C-161B22?style=flat-square&labelColor=0D1117" alt="C" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/Rust-161B22?style=flat-square&labelColor=0D1117" alt="Rust" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+      </div>
     </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/U-Net-161B22?style=flat-square&labelColor=0D1117" alt="U-Net" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/eBPF-161B22?style=flat-square&labelColor=0D1117" alt="eBPF" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&labelColor=0D1117" alt="Git" style="margin: 0; vertical-align: middle;">
-    </td>
-  </tr>
-  <tr style="height: 28px;">
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/C-161B22?style=flat-square&labelColor=0D1117" alt="C" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/ResNet34-161B22?style=flat-square&labelColor=0D1117" alt="ResNet34" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Sigma Rules-161B22?style=flat-square&labelColor=0D1117" alt="Sigma Rules" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&labelColor=0D1117" alt="GitHub" style="margin: 0; vertical-align: middle;">
+    <td style="width: 50%; text-align: center; padding: 0; vertical-align: middle; display: table-cell;">
+      <div style="text-align: left; margin: 0 auto;">
+        <img src="https://img.shields.io/badge/U-Net-161B22?style=flat-square&labelColor=0D1117" alt="U-Net" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/ResNet34-161B22?style=flat-square&labelColor=0D1117" alt="ResNet34" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/Generative AI-161B22?style=flat-square&labelColor=0D1117" alt="Generative AI" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/Agentic AI-161B22?style=flat-square&labelColor=0D1117" alt="Agentic AI" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/MCP-161B22?style=flat-square&labelColor=0D1117" alt="MCP" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+      </div>
     </td>
   </tr>
-  <tr style="height: 28px;">
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Rust-161B22?style=flat-square&labelColor=0D1117" alt="Rust" style="margin: 0; vertical-align: middle;">
+  <tr style="height: 32px; width: 100%;">
+    <td style="width: 50%; text-align: center; padding: 0; vertical-align: middle; display: table-cell;">
+      <div style="text-align: left; margin: 0 auto;">
+        <img src="https://img.shields.io/badge/eBPF-161B22?style=flat-square&labelColor=0D1117" alt="eBPF" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/Sigma Rules-161B22?style=flat-square&labelColor=0D1117" alt="Sigma Rules" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/AST Parsing-161B22?style=flat-square&labelColor=0D1117" alt="AST Parsing" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+      </div>
     </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Generative AI-161B22?style=flat-square&labelColor=0D1117" alt="Generative AI" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/AST Parsing-161B22?style=flat-square&labelColor=0D1117" alt="AST Parsing" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Streamlit-161B22?style=flat-square&labelColor=0D1117" alt="Streamlit" style="margin: 0; vertical-align: middle;">
-    </td>
-  </tr>
-  <tr style="height: 28px;">
-    <td style="width: 25%; text-align: center; padding: 0;"></td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/Agentic AI-161B22?style=flat-square&labelColor=0D1117" alt="Agentic AI" style="margin: 0; vertical-align: middle;">
-    </td>
-    <td style="width: 25%; text-align: center; padding: 0;"></td>
-    <td style="width: 25%; text-align: center; padding: 0;">
-      <img src="https://img.shields.io/badge/MCP-161B22?style=flat-square&labelColor=0D1117" alt="MCP" style="margin: 0; vertical-align: middle;">
+    <td style="width: 50%; text-align: center; padding: 0; vertical-align: middle; display: table-cell;">
+      <div style="text-align: left; margin: 0 auto;">
+        <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&labelColor=0D1117" alt="Git" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&labelColor=0D1117" alt="GitHub" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+        <img src="https://img.shields.io/badge/Streamlit-161B22?style=flat-square&labelColor=0D1117" alt="Streamlit" style="margin: 2px 0; vertical-align: middle; display: inline-block;" />
+      </div>
     </td>
   </tr>
 </table>
