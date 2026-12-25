@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <rect id="panelRx" x="20" y="20" width="760" height="560" rx="20" fill="url(#panelGrad)"/>
+    <linearGradient id="accGrad" x1="0%" y1="0%" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00FF9C"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00FF9C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Panels -->
+  <g transform="translate(20, 20)">
+    <rect width="760" height="560" rx="20" fill="url(#panelGrad)"/>
+
+    <!-- Left: Understand -->
+    <rect x="40" y="40" width="200" height="120" rx="10" fill="#161B22" stroke="#00F0FF" stroke-width="1.5"/>
+    <text x="140" y="78" text-anchor="middle" fill="#00F0FF" font-size="16">UNDERSTAND</text>
+    <text x="140" y="100" text-anchor="middle" fill="#8B949E" font-size="12">Data Collection · Pattern Recognition</text>
+
+    <!-- Center: Experiment -->
+    <rect x="280" y="40" width="200" height="120" rx="10" fill="#161B22" stroke="#A855F7" stroke-width="1.5"/>
+    <text x="380" y="78" text-anchor="middle" fill="#A855F7" font-size="16">EXPERIMENT</text>
+    <text x="380" y="100" text-anchor="middle" fill="#8B949E" font-size="12">Model Training · Hyperparameter Tuning</text>
+
+    <!-- Right: Build -->
+    <rect x="520" y="40" width="200" height="120" rx="10" fill="#161B22" stroke="#00FF9C" stroke-width="1.5"/>
+    <text x="620" y="78" text-anchor="middle" fill="#00FF9C" font-size="16">BUILD</text>
+    <text x="620" y="100" text-anchor="middle" fill="#8B949E" font-size="12">Deployment · Monitoring</text>
+
+    <!-- Arrows connecting -->
+    <line x1="240" y1="80" x2="280" y2="80" stroke="#00F0FF" stroke-width="2"/>
+    <line x1="520" y1="80" x2="560" y2="80" stroke="#00F0FF" stroke-width="2"/>
+
+    <!-- Gradient accents -->
+    <rect x="40" y="40" width="200" height="120" fill="url(#accGrad)" opacity="0.3"/>
+    <rect x="280" y="40" width="200" height="120" fill="url(#accGrad)" opacity="0.3"/>
+    <rect x="520" y="40" width="200" height="120" fill="url(#accGrad)" opacity="0.3"/>
+  </g>
+
+  <!-- Border -->
+  <rect x="2" y="2" width="796" height="596" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
