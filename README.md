@@ -29,11 +29,26 @@ CSE student guided by an **Understand — Experiment — Build** approach. Focus
 
 ## Featured Projects
 
-1. **[WSP](https://github.com/bharvadnidhi9/WSP)** — Weight Space Programming for efficient neural network composition and parameter manipulation. Primary language: **Python**.
+<!-- Featured Project SVG Cards (2-row grid) -->
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin: 16px 0;">
 
-2. **[Rowiee](https://github.com/bharvadnidhi9/Rowiee)** — AI agents that helps in study. Primary language: **Python**; also uses TypeScript, HTML, Kotlin, JavaScript, CSS, and Mako.
+<a href="https://github.com/bharvadnidhi9/WSP" style="text-decoration: none;">
+  <img src="assets/card-wsp.svg" alt="WSP" style="max-width: 48%; height: auto; border: none;">
+</a>
 
-3. **[Stern](https://github.com/bharvadnidhi9/Stern)** — A Garden Of Thoughts: structured knowledge workspace for organizing ideas and exploring generative AI and agentic workflows. Primary language: **HTML**.
+<a href="https://github.com/bharvadnidhi9/Rowiee" style="text-decoration: none;">
+  <img src="assets/card-rowiee.svg" alt="Rowiee" style="max-width: 48%; height: auto; border: none;">
+</a>
+
+</div>
+
+<div style="text-align: center; margin: 8px 0;">
+
+<a href="https://github.com/bharvadnidhi9/Stern" style="text-decoration: none;">
+  <img src="assets/card-stern.svg" alt="Stern" style="max-width: 48%; height: auto; border: none;">
+</a>
+
+</div>
 
 ## Content Creation & Building in Public
 
